@@ -1,10 +1,4 @@
-
-# _   ___   ______        ____ ___  __  __ __  __    _    _   _ ____
-#| \ | \ \ / /  _ \      / ___/ _ \|  \/  |  \/  |  / \  | \ | |  _ \
-#|  \| |\ V /| |_) |____| |  | | | | |\/| | |\/| | / _ \ |  \| | | | |
-#| |\  | | | |  _ <_____| |__| |_| | |  | | |  | |/ ___ \| |\  | |_| |
-#|_| \_| |_| |_| \_\     \____\___/|_|  |_|_|  |_/_/   \_\_| \_|____/
-
+# NYR-COMMAND (NEW YEAR COMMAND)
 **A New Year countdown directly from your Linux terminal.**
 
 NYR-Command is a lightweight countdown application written in C that displays the time remaining until the next New Year.
